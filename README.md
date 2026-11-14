@@ -24,11 +24,13 @@ B.Sc. Software Engineering, Azrieli College of Engineering, Jerusalem (2025).
 
 ### More
 
-**Web:** [grocery](https://github.com/HananelSabag/grocery) (shared grocery list, authorization in Postgres RLS) · [kinders-landing](https://github.com/HananelSabag/kinders-landing) (non-profit site, Next.js) · [Zichron Menachem](https://github.com/Amit-cohen1/ZichronMenachem) (volunteer: patient and medication management for a children's cancer charity) · [task-management-api](https://github.com/HananelSabag/task-management-api) (FastAPI, Docker, CI/CD to AWS)
+**Web:** [Rose&Mor tours](https://github.com/HananelSabag/rose-mor-tours) (booking app for a travel agency: questionnaire, offers over WhatsApp, passport upload with auto-deletion; React, Supabase, Cloudflare Workers) · [grocery](https://github.com/HananelSabag/grocery) (shared grocery list, authorization in Postgres RLS) · [kinders-landing](https://github.com/HananelSabag/kinders-landing) (non-profit site, Next.js) · [Zichron Menachem](https://github.com/Amit-cohen1/ZichronMenachem) (volunteer: patient and medication management for a children's cancer charity) · [task-management-api](https://github.com/HananelSabag/task-management-api) (FastAPI, Docker, CI/CD to AWS)
 
 **Android:** [AutoCare](https://github.com/HananelSabag/AutoCare) · [WorkSchedule](https://github.com/HananelSabag/WorkSchedule) · [VoucherKeeper](https://github.com/HananelSabag/VoucherKeeper) · [Workout-Rebuilt](https://github.com/HananelSabag/Workout-Rebuilt) · [Workout-Tracker](https://github.com/HananelSabag/Workout-Tracker) · [VolunteerHours](https://github.com/HananelSabag/VolunteerHours)
 
 **Windows:** [WorkSchedule-Desktop](https://github.com/HananelSabag/WorkSchedule-Desktop) (WPF) · [TVBoost](https://github.com/HananelSabag/TVBoost) (PowerShell + WPF) · [SaiyanGlass](https://github.com/HananelSabag/SaiyanGlass)
+
+**Smart home:** [EurekaRobot](https://github.com/HananelSabag/EurekaRobot) (prototype: local control of a robot vacuum over the Midea V3 protocol, Python + web app)
 
 **Systems (C / C++):** [HTTP-Proxy-Server](https://github.com/HananelSabag/HTTP-Proxy-Server) · [event-driven-chat-server](https://github.com/HananelSabag/event-driven-chat-server) · [NewsViewerCpp](https://github.com/HananelSabag/NewsViewerCpp) · [Task-Manager-in-Multiple-Languages](https://github.com/HananelSabag/Task-Manager-in-Multiple-Languages)
 
