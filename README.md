@@ -12,6 +12,7 @@ B.Sc. Software Engineering, Azrieli College of Engineering, Jerusalem (2025).
 
 | Project | What it is | Stack |
 |---|---|---|
+| **[Bina](https://github.com/HananelSabag/Bina)** | A personal AI assistant that runs entirely on my laptop: local models on a 6 GB GPU, an agent with 33 tools behind an approval gate, memory and routines, Hebrew web and Android apps, evals and a QLoRA experiment | Python · FastAPI · llama.cpp · React · Capacitor |
 | **[SpendWise](https://github.com/HananelSabag/SpendWise)** · [live](https://spend-wise-kappa.vercel.app) | Personal finance for Israeli bank and card accounts: automatic bank sync, salary-to-salary cycles, card-bill reconciliation | React · Express · PostgreSQL · PWA |
 | **[spendwise-agent](https://github.com/HananelSabag/spendwise-agent)** | The desktop bank-sync agent: credentials sealed with X25519 in the browser, decrypted only in RAM on the user's PC | .NET · Node.js |
 | **[BoostOS](https://github.com/HananelSabag/BoostOS)** | Console-style Windows app that diagnoses a gaming PC, fixes what it can and reports on every match | C# · WebView2 |
@@ -37,4 +38,4 @@ B.Sc. Software Engineering, Azrieli College of Engineering, Jerusalem (2025).
 
 ### Tools I work with
 
-**Front end:** Angular, React, TypeScript, Tailwind, PrimeNG · **Back end and data:** C#, ASP.NET Core, EF Core, Node.js, Express, SQL, Oracle, PostgreSQL, Supabase · **Mobile and desktop:** Kotlin, Jetpack Compose, Wear OS, WPF · **Ways of working:** Git, Azure DevOps, GitHub Actions, Docker, CI/CD, Agile · **AI-assisted development:** Claude Code, Codex, Cursor, MCP
+**Front end:** Angular, React, TypeScript, Tailwind, PrimeNG · **Back end and data:** C#, ASP.NET Core, EF Core, Node.js, Express, SQL, Oracle, PostgreSQL, Supabase · **Mobile and desktop:** Kotlin, Jetpack Compose, Wear OS, WPF · **Ways of working:** Git, Azure DevOps, GitHub Actions, Docker, CI/CD, Agile · **LLMs:** llama.cpp, local models, agents and tool calling, embeddings and search, evals, QLoRA (PEFT) · **AI-assisted development:** Claude Code, Codex, Cursor, MCP
